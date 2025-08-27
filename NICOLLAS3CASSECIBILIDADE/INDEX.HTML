@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carros Turbo – Jogo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Carros Turbo</h1>
+    <nav>
+      <a href="#intro">Introdução</a>
+      <a href="#jogos">Jogos Atuais</a>
+      <a href="#jogo">Mini Jogo</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Introdução -->
+    <section id="intro">
+      <h2>Minha Paixão</h2>
+      <p>
+        Sou apaixonado por <strong>carros turbos</strong> e pelo universo automotivo. 
+        A profissão de mecânico me trouxe conhecimento técnico, mas é o fascínio 
+        pelos motores turbinados que alimenta minha paixão. Esse universo me fascina, 
+        e aqui uno essa paixão com os <em>games</em>.
+      </p>
+      <button id="ctaStart" aria-label="Iniciar mini jogo">Jogar Agora</button>
+    </section>
+
+    <!-- Jogos atuais -->
+    <section id="jogos">
+      <h2>Jogos Atuais</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Forza Horizon 5</h3>
+          <p>Exploração em mundo aberto, centenas de carros e muita personalização de turbo.</p>
+        </div>
+        <div class="card">
+          <h3>Gran Turismo 7</h3>
+          <p>Simulação realista com setups detalhados e foco em performance.</p>
+        </div>
+        <div class="card">
+          <h3>Need for Speed Unbound</h3>
+          <p>Corridas urbanas cheias de estilo, personalização extrema e adrenalina.</p>
+        </div>
+        <div class="card">
+          <h3>F1 24</h3>
+          <p>Velocidade, estratégia e potência híbrida/turbo no campeonato oficial de Fórmula 1.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mini jogo -->
+    <section id="jogo">
+      <h2>Mini Jogo – Reação do Turbo</h2>
+      <p>Quando aparecer <strong>“TURBO!”</strong>, clique o mais rápido possível.</p>
+      <div class="status">
+        <p><b>Estado:</b> <span id="gameState">Pronto</span></p>
+        <p><b>Recorde:</b> <span id="bestTime">–</span></p>
+        <p><b>Último tempo:</b> <span id="lastTime">–</span></p>
+      </div>
+      <button id="btnStart">Iniciar Turbo</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Site feito com acessibilidade e cores do Google.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
